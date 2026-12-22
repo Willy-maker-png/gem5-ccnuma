@@ -5,7 +5,7 @@ This two-node RISC-V model uses **gem5 v25.1.0.1**, Ruby's `MESI_Two_Level` prot
 Two experiments verify cache coherence and measure
 local and remote memory access latency.
 
-[View project slides (PDF)](docs/presentation.pdf)
+[View project slides (pptx)](docs/presentation.pptx)
 
 ## Repository layout
 
