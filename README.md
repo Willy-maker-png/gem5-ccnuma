@@ -4,6 +4,23 @@ This two-node RISC-V model uses **gem5 v25.1.0.1**, Ruby's `MESI_Two_Level` prot
 
 Two experiments trace how a write invalidates the other core's cached copy and measure the extra cycles needed to read a remote cache line.
 
+## Repository layout
+
+gem5-ccnuma/
+├── README.md
+├── docs/
+│   └── presentation.pdf
+├── topologies/
+|   └── MinimalTwoRouter.py
+├── workload/
+|   └── helpers.h
+|   └── link.ld
+|   └── start.S
+|   └── verify.c
+├── minimal_se.py
+├── run_all.py
+└── verify_results.py
+
 ## Quick start
 
 On Ubuntu 24.04 or Ubuntu under WSL2, run the following from the repository root. The runner expects a single-protocol `MESI_Two_Level` build at `~/gem5/build/RISCV_MESI/gem5.opt`. If needed, [build gem5 first](#build-gem5).
@@ -113,3 +130,10 @@ git clone --depth 1 --branch v25.1.0.1 https://github.com/gem5/gem5.git ~/gem5
 Once the build finishes, run `python3 run_all.py` from the repository root.
 
 See the gem5 documentation on [building gem5](https://www.gem5.org/documentation/general_docs/building), [MESI Two Level](https://www.gem5.org/documentation/general_docs/ruby/MESI_Two_Level/), and [debugging with ProtocolTrace](https://www.gem5.org/documentation/learning_gem5/part3/MSIdebugging/).
+
+## Presentation
+
+[View project slides (PDF)](docs/presentation.pdf)
+
+The slides cover the system architecture, cache
+coherence verification, and NUMA latency experiments.
